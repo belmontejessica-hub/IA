@@ -1,0 +1,141 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* Cards de Conteúdo */
+.card {
+    background: #fff;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+.card h2 {
+    margin-bottom: 15px;
+    color: #1e3c72;
+}
+
+ul {
+    list-style-position: inside;
+    margin-left: 10px;
+}
+
+ul li {
+    margin-bottom: 10px;
+}
+
+/* Grid Responsivo (Lados Bons e Ruins) */
+.grid-2-col {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.pro { border-top: 5px solid #2ecc71; }
+.contra { border-top: 5px solid #e74c3c; }
+.supervisao { border-left: 5px solid #f39c12; }
+
+blockquote {
+    font-style: italic;
+    background: #fdf6e2;
+    padding: 15px;
+    border-radius: 5px;
+    margin-top: 15px;
+}
+
+/* Quiz */
+.question-box {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 6px;
+    margin-top: 15px;
+    border: 1px solid #e0e0e0;
+}
+
+.btn {
+    padding: 10px 20px;
+    margin: 10px 5px 0 0;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-true { background-color: #3498db; color: white; }
+.btn-false { background-color: #95a5a6; color: white; }
+
+.btn:hover { opacity: 0.9; }
+
+.feedback {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.correct { color: #2ecc71; }
+.incorrect { color: #e74c3c; }
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #222;
+    color: #bbb;
+    margin-top: 40px;
+}
+
+/* --- RESPONSIVIDADE (Tablets e Celulares) --- */
+
+/* Tablets (Telas de até 768px) */
+@media (max-width: 768px) {
+    .grid-2-col {
+        grid-template-columns: 1fr; /* Transforma as duas colunas em uma linha cada */
+    }
+    header h1 {
+        font-size: 2rem;
+    }
+}
+
+/* Celulares (Telas de até 480px) */
+@media (max-width: 480px) {
+    .card {
+        padding: 20px;
+    }
+    header h1 {
+        font-size: 1.6rem;
+    }
+    .btn {
+        width: 100%; /* Botões do quiz ocupam a linha toda no celular para facilitar o clique */
+        margin-right: 0;
+    }
+}
