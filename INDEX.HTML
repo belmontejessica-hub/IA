@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Impacto da Inteligência Artificial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>O Impacto da Inteligência Artificial</h1>
+        <p>Uma análise sobre o futuro, os prós, os contras e o papel humano.</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="card intro">
+            <h2>O que é o Impacto da IA?</h2>
+            <p>A Inteligência Artificial (IA) está transformando o mundo em um ritmo acelerado. Ela não é mais uma tecnologia do futuro, mas algo presente no nosso dia a dia, mudando a forma como trabalhamos, estudamos e nos comunicamos.</p>
+        </section>
+
+        <div class="grid-2-col">
+            <section class="card pro">
+                <h2>🟢 Os Lados Bons (Benefícios)</h2>
+                <ul>
+                    <li><strong>Avanços na Medicina:</strong> Diagnósticos mais rápidos e precisos de doenças complexas.</li>
+                    <li><strong>Automação de Tarefas:</strong> Computadores realizam trabalhos repetitivos, liberando tempo para a criatividade humana.</li>
+                    <li><strong>Disponibilidade:</strong> Assistentes virtuais e ferramentas de IA funcionam 24 horas por dia, 7 dias por semana.</li>
+                </ul>
+            </section>
+
+            <section class="card contra">
+                <h2>🔴 Os Lados Ruins (Desafios)</h2>
+                <ul>
+                    <li><strong>Desemprego Tecnológico:</strong> Substituição de postos de trabalho que exigem tarefas repetitivas.</li>
+                    <li><strong>Viés e Discriminação:</strong> IAs podem aprender preconceitos humanos se forem treinadas com dados incorretos.</li>
+                    <li><strong>Privacidade:</strong> O uso massivo de dados pessoais para treinar modelos levanta debates sobre segurança.</li>
+                </ul>
+            </section>
+        </div>
+
+        <section class="card supervisao">
+            <h2>🔍 A Importância da Supervisão Humana</h2>
+            <p>Por mais avançada que uma IA seja, ela não possui <strong>empatia, moral ou consciência</strong>. A supervisão humana é essencial para garantir que as decisões automatizadas sejam éticas, justas e seguras.</p>
+            <blockquote>"A IA deve ser uma ferramenta para amplificar a capacidade humana, não para substituí-la sem critérios."</blockquote>
+        </section>
+
+        <section class="card quiz-section">
+            <h2>🧠 Teste seus Conhecimentos</h2>
+            <p>Responda se as afirmações abaixo são Verdadeiras (V) ou Falsas (F):</p>
+            
+            <div id="quiz">
+                <div class="question-box">
+                    <p>1. A Inteligência Artificial possui sentimentos e empatia próprios.</p>
+                    <button class="btn btn-true" onclick="checkAnswer(1, false)">Verdadeiro</button>
+                    <button class="btn btn-false" onclick="checkAnswer(1, true)">Falso</button>
+                    <p id="feedback-1" class="feedback"></p>
+                </div>
+
+                <div class="question-box">
+                    <p>2. A supervisão humana é desnecessária porque a IA nunca comete erros.</p>
+                    <button class="btn btn-true" onclick="checkAnswer(2, false)">Verdadeiro</button>
+                    <button class="btn btn-false" onclick="checkAnswer(2, true)">Falso</button>
+                    <p id="feedback-2" class="feedback"></p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Criado para o GitHub Pages &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
